@@ -3,6 +3,8 @@ These components reside in authors' private libraries and have been listed shoul
 
 ## External Jacks
 * (TH) 2.1 x 5.5mm coax connector
+### 3.5mm Jacks
+* (TH) TR 2-cond, TRS 3-cond, TRRS 4-cond (all pending)
 
 ## Communications
 * UART, I2C - add extra UARTs accessible via I2C
