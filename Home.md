@@ -6,7 +6,7 @@ The root library is ATDevices.lbr created with Autodesk's Eagle PCB design suite
 
 [[Library Components]] - what is already in the Eagle library.
 
-[[Available Components]] - what is available upon request.
+[[Requestable Components]] - what is available upon request.
 
 ## list 1
 
