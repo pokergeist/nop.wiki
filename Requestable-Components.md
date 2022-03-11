@@ -30,4 +30,4 @@ For high- and low-side power switching. Power-up, LEDs, ...
 
 ## Discretes
 * Diodes
-  * (SMD) xx260 and 360 high current, low Vf Schottky diodes.
+  * (SMD) B260A and [[B360A|https://www.digikey.com/en/products/detail/diodes-incorporated/B360A-13-F/724950]] high current, low Vf Schottky diodes.
