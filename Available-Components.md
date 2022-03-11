@@ -6,7 +6,7 @@ These components reside in authors' private libraries and have been listed shoul
 
 ## Communications
 * UART, I2C - add extra UARTs accessible via I2C
-  * (SMD) Ziolog [[ZDU0110RFX|https://www.digikey.com/en/products/detail/zilog/ZDU0110RFX/5878593]] Buffered serial I/O, various status indicator, programmable output pins (I/O, interrupts). Arduino IDE library available.
+  * (SMD) Ziolog [[ZDU0110RFX|https://www.digikey.com/en/products/detail/zilog/ZDU0110RFX/5878593]] Buffered serial I/O, various status indicator, programmable output pins (I/O, interrupts). Private library available (Arduino IDE).
 
 ## Drivers
 * (SMD) Relay drivers (higher current w/ snubber diodes, often optically isolated)
