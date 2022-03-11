@@ -2,7 +2,7 @@
 
 ## Microcontrollers
 
-* (TH) Adafruit Feather
+* (TH) Adafruit Feather [[Adafruit:Feather|https://www.adafruit.com/?q=feather]] -> Feather -> Boards and Wings
 * (TH) Adafruit QTPy pending
 * (TH) Adafruit ItsyBitsy pending
 * (TH) Adafruit Trinket-3v3 pending
