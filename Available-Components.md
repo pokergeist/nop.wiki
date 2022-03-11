@@ -4,14 +4,19 @@ These components reside in authors' private libraries and have been listed shoul
 ## External Jacks
 * (TH) 2.1 x 5.5mm coax connector
 
+## Communications
+* UART, I2C - add extra UARTs accessible via I2C
+  * (SMD) Ziolog [[ZDU0110RFX|https://www.digikey.com/en/products/detail/zilog/ZDU0110RFX/5878593]] Buffered serial I/O, various status indicator, programmable output pins (I/O, interrupts). Arduino IDE library available.
+
 ## Drivers
-* Relay drivers (higher current w/ snubber dioes, often optically isolated)
+* (SMD) Relay drivers (higher current w/ snubber diodes, often optically isolated)
 
 ## Transistors (BJT & MOSFETs)
+For high- and low-side power switching. Power-up, LEDs, ...
 
 ## On-board I/O
-* I2C Multiplexer - allows the use of I2C devices with identical I2C address
-* (SMD) MCP23017 Port Expander - more I/O lines and interrupt options
+* (SMD) I2C Multiplexer - allows the use of I2C devices with identical I2C address. Adafruit Learning Code.
+* (SMD) MCP23x17 and MCP23x08 Port Expander - more I/O lines and interrupt options. Adafruit MCP23XXX library.
 
 ## Power
 * Battery
@@ -21,11 +26,8 @@ These components reside in authors' private libraries and have been listed shoul
 * Power Switches
   * (SMD) 1- and 2-channel power switches for active power management by the MCU.
 * Voltage and Current Sensors
-  * (SMD) INA219 and similar
+  * (SMD) INA219 and similar. Adafruit library.
 
 ## Discretes
 * Diodes
   * (SMD) xx260 and 360 high current, low Vf Schottky diodes.
-* 
-
- 
