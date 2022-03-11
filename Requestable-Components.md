@@ -6,7 +6,7 @@ These components reside in authors' private libraries and are available upon req
 ### 3.5mm Jacks
 * (TH) TR 2-cond, TRS 3-cond, TRRS 4-cond (all pending)
 ### Bluetooth HC-05
-* (SMD) [[SMH-106-02-T-S|https://www.digikey.com/short/zchp22q5]] 6-pin @ 0.1" for HC-05 Bluetooth module or Dupont connector.
+* (SMD) Samtec [[SMH-106-02-T-S|https://www.digikey.com/short/zchp22q5]] 6-pin @ 0.1" for HC-05 Bluetooth module or Dupont connector.
 
 ## Communications
 * UART, I2C - add extra UARTs accessible via I2C
