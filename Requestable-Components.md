@@ -1,5 +1,5 @@
 # Available Components
-These components reside in authors' private libraries and have been listed should they be of interest to other makers upon request.
+These components reside in authors' private libraries and are available upon request.
 
 ## External Jacks
 * (TH) 2.1 x 5.5mm coax connector
