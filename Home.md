@@ -9,5 +9,5 @@
 ## list 2
 * whatever
 
-[[device categories]]
+[[Device Categories]]
 
