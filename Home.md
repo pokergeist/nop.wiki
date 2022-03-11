@@ -1,5 +1,3 @@
-Welcome to the nop wiki!
-
 # Tinkering with the Wiki
 
 ## list 1
@@ -10,3 +8,6 @@ Welcome to the nop wiki!
 
 ## list 2
 * whatever
+
+[[device categories]]
+
