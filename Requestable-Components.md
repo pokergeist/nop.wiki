@@ -22,9 +22,11 @@ For high- and low-side power switching. Power-up, LEDs, ...
 * Battery
   * (TH) JST XH2 RA - 2.5mm pitch connector used on Adafruit's Feather board as the battery terminal.
 * DC Converter
-  * (SMD) DC buck and buck-boost converters, minimum components, 2 and 3 amp.
+  * DC buck and buck-boost converters, minimum components, 2 and 3 amp.
+    * (SMD) Microchip [[LMZ22003TZE/NOPB|https://www.digikey.com/en/products/detail/texas-instruments/LMZ22003TZE-NOPB/2625394]] 3A 6-20V in
 * Power Switches
-  * (SMD) 1- and 2-channel power switches for active power management by the MCU.
+  * 1- and 2-channel power switches for active power management by the MCU.
+    * (SMD) Microchip [[MIC94066YML|https://www.digikey.com/en/products/detail/microchip-technology/MIC94066YML-TR/1207431]] 2-channel 1:1 2A
 * Voltage and Current Sensors
   * (SMD) INA219 and similar. Adafruit library.
 
