@@ -11,5 +11,6 @@
 
 [[Library Components]]
 
-[[Device Categories]]
+[[Components available for import|Available Components]]
+
 
