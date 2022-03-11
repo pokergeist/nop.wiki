@@ -15,7 +15,7 @@ These components reside in authors' private libraries and have been listed shoul
 * (SMD) Relay drivers (higher current w/ snubber diodes, often optically isolated)
 
 ## Tone Detector
-* (TH) TI [[LM567CN|https://www.digikey.com/short/f1800nz2]] 8-DIP PLL Tone Detector
+* (TH) TI [[LM567CN|https://www.digikey.com/short/f1800nz2]] PLL Tone Detector, 8-DIP
 
 ## Transistors (BJT & MOSFETs)
 For high- and low-side power switching. Power-up, LEDs, ...
