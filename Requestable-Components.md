@@ -9,10 +9,13 @@ These components reside in authors' private libraries and have been listed shoul
   * (SMD) Ziolog [[ZDU0110RFX|https://www.digikey.com/en/products/detail/zilog/ZDU0110RFX/5878593]] Buffered serial I/O, various status indicator, programmable output pins (I/O, interrupts). Private library available (Arduino IDE).
 
 ## Digital Potentiometer/Rheostats
-* (TH) AD [[DS18030-010+|https://www.digikey.com/short/frvjjm7d]] I2C 2x10kΩ linear taper, 256 step
+* (TH) AD [[DS18030-010+|https://www.digikey.com/short/frvjjm7d]] I2C 2x10kΩ linear taper, 256 step, 16-DIP
 
 ## Drivers
 * (SMD) Relay drivers (higher current w/ snubber diodes, often optically isolated)
+
+## Tone Detector
+* (TH) TI [[LM567CN|https://www.digikey.com/short/f1800nz2]] 8-DIP PLL Tone Detector
 
 ## Transistors (BJT & MOSFETs)
 For high- and low-side power switching. Power-up, LEDs, ...
