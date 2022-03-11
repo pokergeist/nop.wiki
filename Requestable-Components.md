@@ -44,3 +44,9 @@ For high- and low-side power switching. Power-up, LEDs, ...
 * Diodes
   * High current, low Vf Schottky diodes:
     * (SMD) [[B360A|https://www.digikey.com/en/products/detail/diodes-incorporated/B360A-13-F/724950]] 3A
+***
+### Legend
+SMD - Surface Mount Device, some may be hand solderable.<br>
+TH - Through Hole Component
+
+Listed components are available for the Eagle library. Library tags will probably be added as more library options become available.
