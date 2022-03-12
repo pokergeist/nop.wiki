@@ -11,6 +11,7 @@
 
 ## I/O
 * (SMD) Qwiic/STEMMA QT - JST SH-4 @ 1mm [[SM04B-SRSS-TB(LF)(SN)|https://www.digikey.com/en/products/detail/jst-sales-america-inc/SM04B-SRSS-TB-LF-SN/926710]]
+  * Possible substitutes (unverified): Digi-Key [[search|https://www.digikey.com/short/n3hjjdtq]] in light of supply chain issues.
 
 ## Headers
 * (TH) 1x16 @ 2.54mm : Feather
