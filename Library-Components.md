@@ -10,7 +10,7 @@
 * (TH) Arduino UNO pending
 
 ## I/O
-* (SMD) Qwiic/STEMMA QT - JST [[SM04B-SRSS-TB(LF)(SN)|https://www.digikey.com/en/products/detail/jst-sales-america-inc/SM04B-SRSS-TB-LF-SN/926710]]
+* (SMD) Qwiic/STEMMA QT - JST SH-4 @ 1mm [[SM04B-SRSS-TB(LF)(SN)|https://www.digikey.com/en/products/detail/jst-sales-america-inc/SM04B-SRSS-TB-LF-SN/926710]]
 
 ## Headers
 * (TH) 1x16 @ 2.54mm : Feather
